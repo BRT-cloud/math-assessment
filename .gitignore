@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local environment & Vercel
+.env
+.env.*
+.vercel/
+
+# Reference curriculum MCP repository (data extracted into src/data/curriculumMap.ts)
+korean-elementary-learning-map-mcp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
