@@ -15,3 +15,6 @@ korean-elementary-learning-map-mcp/
 # OS & editor files
 .DS_Store
 Thumbs.db
+
+.vercel
+.env*
